@@ -1,0 +1,26 @@
+# ESP-IDF build output
+build/
+sdkconfig
+sdkconfig.old
+managed_components/
+dependencies.lock
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Agent runtime files
+pc_agent/agent.log
+pc_agent/*.pid
+
+# VS Code user/local files
+.vscode/ipch/
+*.code-workspace
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*.tmp
